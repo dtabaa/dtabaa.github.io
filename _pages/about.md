@@ -30,6 +30,6 @@ I am an **MSc student in Advanced Computer Science** at the University of Oxford
 
 Before Oxford, I was a Research Associate at Carnegie Mellon University Qatar on a QRDI funded project to develop a mobile robot solution to enable autonomous greenhouse monitoring. I had the great pleasure of working with Dr. [Gianni Di Caro](http://www.giannidicaro.com/), who also was my thesis advisor during my undergrad at CMU.
 
-In addition to my research, I have a strong interest in computer systems design and implementation. I have previously  co-designed and implemented a UNIX-like kernel that supports preemptive scheduling and provides device drivers for console, keyboard, and timer hardware. 
+In addition to my research, I have a strong interest in computer systems design and implementation. I have previously co-designed and implemented a UNIX-like kernel that supports preemptive scheduling and provides device drivers for console, keyboard, and timer hardware.
 
 Beyond Computers, I am passionate about Arabic calligraphy & Poetry. I am also an avid listener of [maqāmāt music](https://www.youtube.com/watch?v=UmZ3P0A6yPA)
