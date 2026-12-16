@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-I won 2nd Best Oral Presentation at the 12th Annual Undergraduate Research Experience Program Competition.
+I presented our team's work on HyBrush, a drone for cleaning solar panels, at the 17th Annual UREP Competition, and we [won second place](https://www.qatar.cmu.edu/news/cmu-q-student-researchers-win-second-place-at-17th-annual-urep-awards/) for oral presentation!
