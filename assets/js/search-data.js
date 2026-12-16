@@ -52,12 +52,27 @@ ninja.data = [{
           section: "News",},{id: "news-two-papers-got-accepted-at-iros-2025-agrirobotics-workshop",
           title: 'Two papers got accepted at IROS 2025 AgriRobotics Workshop!',
           description: "",
+          section: "News",},{id: "news-i-won-2nd-best-oral-presentation-at-the-12th-annual-undergraduate-research-experience-program-competition",
+          title: 'I won 2nd Best Oral Presentation at the 12th Annual Undergraduate Research Experience...',
+          description: "",
+          section: "News",},{id: "news-i-have-been-awarded-the-oxford-sheikh-mohammed-bin-rashid-al-maktoum-graduate-scholarship",
+          title: 'I have been awarded the Oxford–Sheikh Mohammed bin Rashid Al Maktoum Graduate Scholarship!...',
+          description: "",
+          section: "News",},{id: "news-our-paper-on-preserving-machine-readable-patterns-in-gaussian-splatting-was-published-at-icann-2026",
+          title: 'Our paper on preserving machine-readable patterns in Gaussian Splatting was published at ICANN...',
+          description: "",
+          section: "News",},{id: "news-i-have-started-my-msc-in-advanced-computer-science-at-the-university-of-oxford",
+          title: 'I have started my MSc in Advanced Computer Science at the University of...',
+          description: "",
+          section: "News",},{id: "news-field2sim-will-appear-at-wacv-2027-the-paper-is-now-on-arxiv",
+          title: 'Field2Sim will appear at WACV 2027! The paper is now on arXiv.',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%64%74%61%62%61%61@%61%6E%64%72%65%77.%63%6D%75.%65%64%75", "_blank");
+          window.open("mailto:%64%69%72%61%6D.%74%61%62%61%61@%63%73.%6F%78.%61%63.%75%6B", "_blank");
         },
       },{
         id: 'social-linkedin',
