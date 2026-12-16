@@ -26,7 +26,7 @@ latest_posts:
 
 On a mission to make robots perceive beyond what they see.
 
-I am an **MSc student in Advanced Computer Science** at the University of Oxford, specializing in Artificial Intelligence and supported by the Oxford–Sheikh Mohammed bin Rashid Al Maktoum Graduate Scholarship. I work across numerous domains, including [photorealistic rendering, 3D deep learning, and robotic simulation](/publications), and I am currently collaborating with the BOLD Lab on generalist locomotion policies for robots.
+I am an **MSc student in Advanced Computer Science** at the University of Oxford, specializing in Artificial Intelligence and supported by the Oxford–Sheikh Mohammed bin Rashid Al Maktoum Graduate Scholarship. I work across numerous domains, including robot learning, [photorealistic rendering, 3D deep learning, and robotic simulation](/publications). At the moment, I am working with [BOLD](https://bold-lab.ai/) on robots that can get past obstacles even when they are damaged.
 
 Before Oxford, I was a Research Associate at Carnegie Mellon University Qatar on a QRDI funded project to develop a mobile robot solution to enable autonomous greenhouse monitoring. I had the great pleasure of working with Dr. [Gianni Di Caro](http://www.giannidicaro.com/), who also was my thesis advisor during my undergrad at CMU.
 
