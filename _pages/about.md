@@ -24,9 +24,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-On a mission to make robots percieve beyond what they see.
+On a mission to make robots perceive beyond what they see.
 
-I am a **Research Associate** at Carnegie Mellon University Qatar on a QRDI funded project to develop a mobile robot solution to enable autonomous greenhouse monitoring. I work across numerous domains, including [photorealistic rendering, 3D deep learning, and robotic simulation](/publications). I have the great pleasure of working with Dr. [Gianni Di Caro](http://www.giannidicaro.com/), who also was my thesis advisor during my undergrad at CMU.
+I am an **MSc student in Advanced Computer Science** at the University of Oxford, specializing in Artificial Intelligence and supported by the Oxford–Sheikh Mohammed bin Rashid Al Maktoum Graduate Scholarship. I work across numerous domains, including [photorealistic rendering, 3D deep learning, and robotic simulation](/publications), and I am currently collaborating with the BOLD Lab on generalist locomotion policies for robots.
+
+Before Oxford, I was a Research Associate at Carnegie Mellon University Qatar on a QRDI funded project to develop a mobile robot solution to enable autonomous greenhouse monitoring. I had the great pleasure of working with Dr. [Gianni Di Caro](http://www.giannidicaro.com/), who also was my thesis advisor during my undergrad at CMU.
 
 In addition to my research, I have a strong interest in computer systems design and implementation. I have previously  co-designed and implemented a UNIX-like kernel that supports preemptive scheduling and provides device drivers for console, keyboard, and timer hardware. 
 

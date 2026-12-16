@@ -3,35 +3,40 @@
 
 @string{aps = {American Physical Society,}}
 
-@article{tabaa2025greenhousesplatdatasetphotorealisticgreenhouse,
-  abbr={ArXiv preprint},
-  title={GreenhouseSplat: A Dataset of Photorealistic Greenhouse Simulations for Mobile Robotics}, 
+@inproceedings{tabaa2027field2sim,
+  abbr={WACV 2027},
+  title={Field2Sim: Turning In-Field Images into Simulation-Ready Plant Assets},
   author={Diram Tabaa and Gianni Di Caro},
-  journal={Submitted},
-  month={Oct},
-  year={2025},
+  booktitle={IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year={2027},
+  note={To appear},
   eprint={2510.01848},
   archivePrefix={arXiv},
   primaryClass={cs.RO},
-  arxiv={https://arxiv.org/abs/2510.01848}, 
-  preview={greenhouse-splat.gif},
-  abstract={Simulating greenhouse environments is critical for developing and evaluating robotic systems for agriculture, yet existing approaches rely on simplistic or synthetic assets that limit simulation-to-real transfer. Recent advances in radiance field methods, such as Gaussian splatting, enable photorealistic reconstruction but have so far been restricted to individual plants or controlled laboratory conditions. In this work, we introduce GreenhouseSplat, a framework and dataset for generating photorealistic greenhouse assets directly from inexpensive RGB images. The resulting assets are integrated into a ROS-based simulation with support for camera and LiDAR rendering, enabling tasks such as localization with fiducial markers. We provide a dataset of 82 cucumber plants across multiple row configurations and demonstrate its utility for robotics evaluation. GreenhouseSplat represents the first step toward greenhouse-scale radiance-field simulation and offers a foundation for future research in agricultural robotics.}
+  arxiv={2510.01848},
+  website={https://dtabaa.github.io/field2sim},
+  code={https://github.com/dtabaa/field2sim},
+  selected={true},
+  preview={field2sim.png},
+  abstract={Realistic, semantically annotated plant models are essential for evaluating agricultural robot perception and view planning under representative visual conditions in simulation, but creating such assets from real crops remains difficult. Existing approaches often trade annotation quality for visual realism or require specialized capture equipment. We introduce Field2Sim, a modular pipeline that converts handheld smartphone images of crop rows into photorealistic Gaussian Splatting reconstructions with separated plants and individually identified fruits. Field2Sim selects its reconstruction backbone based on downstream fruit-segmentation performance, transfers 2D semantic masks into 3D without additional segmentation training, and introduces a novel two-pass fruit-instance identification method that refines geometric clusters using multi-view 2D instance evidence. We evaluate Field2Sim on five capsicum rows in a commercial greenhouse containing 1,722 annotated fruits, where the two-pass method achieves a 3D panoptic quality of 0.954, compared with 0.808 for geometric clustering alone, and reduces fruit-count error from 20.0% to 1.5%. We publicly release a dataset of the five reconstructions with their plant and fruit annotations, together with our code, to support simulation-based research on agricultural robot perception and view planning.}
 }
 
-@article{tabaa2025fiducialmarkersplattinghighfidelity,
-  abbr={ArXiv preprint},
-  title={Fiducial Marker Splatting for High-Fidelity Robotics Simulations}, 
+@inproceedings{tabaa2026hybrid,
+  abbr={ICANN 2026},
+  title={Hybrid Analytical–Learned Representations for Preserving Machine-Readable Patterns in Gaussian Splatting},
   author={Diram Tabaa and Gianni Di Caro},
-  journal={Submitted},
-  month={Aug},
-  year={2025},
+  booktitle={Artificial Neural Networks and Machine Learning – ICANN 2026},
+  publisher={Springer Nature Switzerland},
+  pages={631--643},
+  month={Sep},
+  year={2026},
   eprint={2508.17012},
   archivePrefix={arXiv},
   primaryClass={cs.CV},
-  arxiv={https://arxiv.org/abs/2508.17012},
-  selected={true}, 
-  preview={fiducial.png},
-  abstract={High-fidelity 3D simulation is critical for training mobile robots, but its traditional reliance on mesh-based representations often struggle in complex environments, such as densely packed greenhouses featuring occlusions and repetitive structures. Recent neural rendering methods, like Gaussian Splatting (GS), achieve remarkable visual realism but lack flexibility to incorporate fiducial markers, which are essential for robotic localization and control. We propose a hybrid framework that combines the photorealism of GS with structured marker representations. Our core contribution is a novel algorithm for efficiently generating GS-based fiducial markers (e.g., AprilTags) within cluttered scenes. Experiments show that our approach outperforms traditional image-fitting techniques in both efficiency and pose-estimation accuracy. We further demonstrate the framework's potential in a greenhouse simulation. This agricultural setting serves as a challenging testbed, as its combination of dense foliage, similar-looking elements, and occlusions pushes the limits of perception, thereby highlighting the framework's value for real-world applications.}
+  arxiv={2508.17012},
+  selected={true},
+  preview={hybrid-markers.png},
+  abstract={3D Gaussian Splatting (3DGS) represents scenes as collections of anisotropic Gaussian primitives optimized end-to-end via differentiable rasterization, achieving photorealistic quality with real-time rendering performance. However, the inherently smooth nature of Gaussian kernels makes them poorly suited to high-frequency binary structures such as fiducial markers and QR codes, which standard gradient-based optimization consistently blurs beyond machine readability. We propose a hybrid analytical–learned reconstruction framework that addresses this fundamental limitation of Gaussian-based scene representations. Our method detects fiducial markers in the input imagery and replaces their learned primitives with analytically constructed Gaussians derived from a minimum rectilinear partition and exponential tiling scheme, while the remainder of the scene retains its standard learned representation. A lightweight appearance transfer step adapts marker colours to scene illumination using k-means clustering of the surrounding learned Gaussians, avoiding further iterative optimization. Experiments on real-world indoor and outdoor scenes show that our approach dramatically improves marker decodability, measured by a novel cosine-weighted readability metric, over standard 3DGS, 2DGS, and texture-augmented baselines, while maintaining competitive image quality and reducing primitive count. These results demonstrate a practical path toward simulation-ready scene reconstructions that preserve the functional semantics required by downstream robotic localization, autonomous navigation, and warehouse logistics systems.}
 }
 
 @article{Tabaa2024,
