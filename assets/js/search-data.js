@@ -64,8 +64,8 @@ ninja.data = [{
           section: "News",},{id: "news-i-have-started-my-msc-in-advanced-computer-science-at-the-university-of-oxford",
           title: 'I have started my MSc in Advanced Computer Science at the University of...',
           description: "",
-          section: "News",},{id: "news-field2sim-will-appear-at-wacv-2027-the-paper-is-now-on-arxiv",
-          title: 'Field2Sim will appear at WACV 2027! The paper is now on arXiv.',
+          section: "News",},{id: "news-field2sim-will-appear-at-wacv-2027-as-an-oral-presentation-the-paper-is-now-on-arxiv",
+          title: 'Field2Sim will appear at WACV 2027 as an oral presentation! The paper is...',
           description: "",
           section: "News",},{
         id: 'social-email',
